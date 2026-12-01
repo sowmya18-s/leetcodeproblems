@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0189-rotate-array) |
+| [0216-combination-sum-iii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0349-intersection-of-two-arrays) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0040-combination-sum-ii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0216-combination-sum-iii) |
 ## Simulation
 |  |
 | ------- |
