@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sowmya18-s/leetcodeproblems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/sowmya18-s/leetcodeproblems/tree/master/2409-count-days-spent-together) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sowmya18-s/leetcodeproblems/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/sowmya18-s/leetcodeproblems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0905-sort-array-by-parity](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0917-reverse-only-letters) |
 | [0977-squares-of-a-sorted-array](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0977-squares-of-a-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/sowmya18-s/leetcodeproblems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Quicksort
 |  |
 | ------- |
