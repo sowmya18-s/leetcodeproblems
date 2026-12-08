@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0037-sudoku-solver](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0051-n-queens) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0037-sudoku-solver) |
 | [0169-majority-element](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0242-valid-anagram) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0037-sudoku-solver) |
 | [0074-search-a-2d-matrix](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/1901-find-a-peak-element-ii) |
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0051-n-queens) |
@@ -294,5 +298,10 @@ A collection of LeetCode questions to ace the coding interview!
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0051-n-queens) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
