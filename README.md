@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/sowmya18-s/leetcodeproblems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/1901-find-a-peak-element-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sowmya18-s/leetcodeproblems/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/sowmya18-s/leetcodeproblems/tree/master/2256-minimum-average-difference) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sowmya18-s/leetcodeproblems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/sowmya18-s/leetcodeproblems/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sowmya18-s/leetcodeproblems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0410-split-array-largest-sum) |
+| [2256-minimum-average-difference](https://github.com/sowmya18-s/leetcodeproblems/tree/master/2256-minimum-average-difference) |
 ## Timsort
 |  |
 | ------- |
