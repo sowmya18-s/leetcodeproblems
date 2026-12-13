@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0131-palindrome-partitioning](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0131-palindrome-partitioning) |
 | [0205-isomorphic-strings](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0242-valid-anagram) |
+| [0282-expression-add-operators](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0282-expression-add-operators) |
 | [0344-reverse-string](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0344-reverse-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0796-rotate-string) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0050-powx-n](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0189-rotate-array) |
+| [0282-expression-add-operators](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0282-expression-add-operators) |
 | [2409-count-days-spent-together](https://github.com/sowmya18-s/leetcodeproblems/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/sowmya18-s/leetcodeproblems/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sowmya18-s/leetcodeproblems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0090-subsets-ii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0216-combination-sum-iii) |
+| [0282-expression-add-operators](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0282-expression-add-operators) |
 ## Simulation
 |  |
 | ------- |
