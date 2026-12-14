@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0069-sqrtx](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0189-rotate-array) |
 | [0282-expression-add-operators](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0282-expression-add-operators) |
+| [1922-count-good-numbers](https://github.com/sowmya18-s/leetcodeproblems/tree/master/1922-count-good-numbers) |
 | [2409-count-days-spent-together](https://github.com/sowmya18-s/leetcodeproblems/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/sowmya18-s/leetcodeproblems/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sowmya18-s/leetcodeproblems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/sowmya18-s/leetcodeproblems/tree/master/1922-count-good-numbers) |
 ## Binary Indexed Tree
 |  |
 | ------- |
