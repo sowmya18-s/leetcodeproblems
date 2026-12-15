@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0017-letter-combinations-of-a-phone-number) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0005-longest-palindromic-substring) |
 | [0075-sort-colors](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0022-generate-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0410-split-array-largest-sum) |
@@ -331,4 +334,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0079-word-search](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0079-word-search) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
