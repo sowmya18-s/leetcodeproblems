@@ -355,4 +355,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/sowmya18-s/leetcodeproblems/tree/master/2104-sum-of-subarray-ranges) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
