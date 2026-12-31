@@ -370,4 +370,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0237-delete-node-in-a-linked-list) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/sowmya18-s/leetcodeproblems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
