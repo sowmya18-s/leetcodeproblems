@@ -13,7 +13,7 @@ class Solution {
         ListNode ans=new ListNode(0);
         ListNode temp=ans;
         int c=0;
-        while(l1!=null||l2!=null){
+        while(l1!=null||l2!=null||c!=0){
             int s=0;
             if(l1!=null){
                 s+=l1.val;
@@ -29,12 +29,6 @@ class Solution {
             temp.next=curr;
             temp=temp.next;
         }
-        if(c!=0){
-            ListNode curr=new ListNode(c);
-            temp.next=curr;
-            temp=temp.next;
-        }
-        
         return ans.next;
     }
 }
