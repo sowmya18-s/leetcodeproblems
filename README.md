@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0069-sqrtx) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0050-powx-n) |
 | [1922-count-good-numbers](https://github.com/sowmya18-s/leetcodeproblems/tree/master/1922-count-good-numbers) |
 ## Binary Indexed Tree
@@ -370,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0002-add-two-numbers) |
 | [0237-delete-node-in-a-linked-list](https://github.com/sowmya18-s/leetcodeproblems/tree/master/0237-delete-node-in-a-linked-list) |
 ## Graph Theory
 |  |
